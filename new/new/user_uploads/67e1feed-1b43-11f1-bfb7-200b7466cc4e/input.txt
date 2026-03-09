@@ -1,0 +1,6 @@
+file 'free-nature-images.jpg'
+duration 1
+file 'images.jpg'
+duration 1
+file 'istockphoto-814423752-612x612.jpg'
+duration 1

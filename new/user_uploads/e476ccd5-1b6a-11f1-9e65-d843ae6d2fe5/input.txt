@@ -1,0 +1,3 @@
+file 'hi.jpg'
+duration 1
+file 'hi.jpg'

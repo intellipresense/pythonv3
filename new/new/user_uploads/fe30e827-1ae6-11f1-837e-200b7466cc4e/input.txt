@@ -1,0 +1,4 @@
+file 'image1.jpg'
+duration 3
+file 'image2.jpg'
+duration 3
